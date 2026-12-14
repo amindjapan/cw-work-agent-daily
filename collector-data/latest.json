@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T09:40:56.285Z",
-  "generatedAtJst": "2026/12/13 18:40",
+  "generatedAt": "2026-12-14T10:00:10.129Z",
+  "generatedAtJst": "2026/12/14 19:00",
   "keywords": [
     "Python データ整理",
     "ChatGPT リサーチ",
@@ -51,7 +51,7 @@
       "keyword": "ChatGPT 文章 作成",
       "ok": true,
       "status": 200,
-      "imported": 48
+      "imported": 49
     },
     {
       "keyword": "データ 整理 自動化",
@@ -87,7 +87,7 @@
       "keyword": "提案資料 作成",
       "ok": true,
       "status": 200,
-      "imported": 50
+      "imported": 49
     },
     {
       "keyword": "レポート 作成",
@@ -96,7 +96,7 @@
       "imported": 50
     }
   ],
-  "totalJobs": 541,
+  "totalJobs": 546,
   "safeCandidates": 29,
   "recommendation": {
     "id": "13649860",
@@ -107,8 +107,8 @@
     "status": "released",
     "expiresAt": "2026-12-22",
     "applications": 4,
-    "importedAt": "2026-12-13T09:40:59.541Z",
-    "detailCheckedAt": "2026-12-13T09:41:24.205Z",
+    "importedAt": "2026-12-14T10:00:13.573Z",
+    "detailCheckedAt": "2026-12-14T10:00:37.206Z",
     "url": "https://crowdworks.jp/public/jobs/13649860",
     "sourceUrl": "https://crowdworks.jp/public/jobs/search",
     "analysis": {
@@ -144,9 +144,9 @@
   "collection": {
     "schemaVersion": 1,
     "status": "attempts_completed",
-    "startedAt": "2026-12-13T09:40:56.285Z",
-    "attemptsCompletedAt": "2026-12-13T09:41:27.549Z",
-    "decisionAsOf": "2026-12-13T09:40:56.285Z",
+    "startedAt": "2026-12-14T10:00:10.129Z",
+    "attemptsCompletedAt": "2026-12-14T10:00:41.115Z",
+    "decisionAsOf": "2026-12-14T10:00:10.129Z",
     "search": {
       "planned": 13,
       "attempted": 13,
@@ -155,16 +155,16 @@
       "notAttempted": 0
     },
     "details": {
-      "observed": 541,
+      "observed": 546,
       "attempted": 80,
-      "succeeded": 65,
-      "failed": 15,
-      "notAttempted": 461
+      "succeeded": 66,
+      "failed": 14,
+      "notAttempted": 466
     },
     "candidates": {
       "machine": 29,
-      "detailConfirmed": 14,
-      "detailUnconfirmed": 15
+      "detailConfirmed": 15,
+      "detailUnconfirmed": 14
     }
   }
 }
