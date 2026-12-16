@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T16:03:38.824Z",
-  "generatedAtJst": "2026/12/16 1:03",
+  "generatedAt": "2026-12-16T09:52:07.445Z",
+  "generatedAtJst": "2026/12/16 18:52",
   "keywords": [
     "Python データ整理",
     "ChatGPT リサーチ",
@@ -21,7 +21,7 @@
       "keyword": "Python データ整理",
       "ok": true,
       "status": 200,
-      "imported": 32
+      "imported": 33
     },
     {
       "keyword": "ChatGPT リサーチ",
@@ -96,8 +96,8 @@
       "imported": 50
     }
   ],
-  "totalJobs": 545,
-  "safeCandidates": 34,
+  "totalJobs": 546,
+  "safeCandidates": 35,
   "recommendation": {
     "id": "13649860",
     "title": "【基本報酬あり＋成約で売上20%×6か月】お店向け「問い合わせ整理・事務自動化」の営業パートナー募集｜紹介中心・副業OK",
@@ -107,8 +107,8 @@
     "status": "released",
     "expiresAt": "2026-12-22",
     "applications": 4,
-    "importedAt": "2026-12-15T16:03:41.042Z",
-    "detailCheckedAt": "2026-12-15T16:04:01.138Z",
+    "importedAt": "2026-12-16T09:52:10.547Z",
+    "detailCheckedAt": "2026-12-16T09:52:38.489Z",
     "url": "https://crowdworks.jp/public/jobs/13649860",
     "sourceUrl": "https://crowdworks.jp/public/jobs/search",
     "analysis": {
@@ -144,9 +144,9 @@
   "collection": {
     "schemaVersion": 1,
     "status": "attempts_completed",
-    "startedAt": "2026-12-15T16:03:38.824Z",
-    "attemptsCompletedAt": "2026-12-15T16:04:02.766Z",
-    "decisionAsOf": "2026-12-15T16:03:38.824Z",
+    "startedAt": "2026-12-16T09:52:07.445Z",
+    "attemptsCompletedAt": "2026-12-16T09:52:39.932Z",
+    "decisionAsOf": "2026-12-16T09:52:07.445Z",
     "search": {
       "planned": 13,
       "attempted": 13,
@@ -155,16 +155,16 @@
       "notAttempted": 0
     },
     "details": {
-      "observed": 545,
+      "observed": 546,
       "attempted": 80,
-      "succeeded": 62,
-      "failed": 18,
-      "notAttempted": 465
+      "succeeded": 61,
+      "failed": 19,
+      "notAttempted": 466
     },
     "candidates": {
-      "machine": 34,
+      "machine": 35,
       "detailConfirmed": 16,
-      "detailUnconfirmed": 18
+      "detailUnconfirmed": 19
     }
   }
 }
