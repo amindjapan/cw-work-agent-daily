@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T09:52:07.445Z",
-  "generatedAtJst": "2026/12/16 18:52",
+  "generatedAt": "2026-12-17T02:30:23.148Z",
+  "generatedAtJst": "2026/12/17 11:30",
   "keywords": [
     "Python データ整理",
     "ChatGPT リサーチ",
@@ -96,8 +96,8 @@
       "imported": 50
     }
   ],
-  "totalJobs": 546,
-  "safeCandidates": 35,
+  "totalJobs": 549,
+  "safeCandidates": 34,
   "recommendation": {
     "id": "13649860",
     "title": "【基本報酬あり＋成約で売上20%×6か月】お店向け「問い合わせ整理・事務自動化」の営業パートナー募集｜紹介中心・副業OK",
@@ -107,8 +107,8 @@
     "status": "released",
     "expiresAt": "2026-12-22",
     "applications": 4,
-    "importedAt": "2026-12-16T09:52:10.547Z",
-    "detailCheckedAt": "2026-12-16T09:52:38.489Z",
+    "importedAt": "2026-12-17T02:30:26.055Z",
+    "detailCheckedAt": "2026-12-17T02:30:49.343Z",
     "url": "https://crowdworks.jp/public/jobs/13649860",
     "sourceUrl": "https://crowdworks.jp/public/jobs/search",
     "analysis": {
@@ -144,9 +144,9 @@
   "collection": {
     "schemaVersion": 1,
     "status": "attempts_completed",
-    "startedAt": "2026-12-16T09:52:07.445Z",
-    "attemptsCompletedAt": "2026-12-16T09:52:39.932Z",
-    "decisionAsOf": "2026-12-16T09:52:07.445Z",
+    "startedAt": "2026-12-17T02:30:23.148Z",
+    "attemptsCompletedAt": "2026-12-17T02:30:50.586Z",
+    "decisionAsOf": "2026-12-17T02:30:23.148Z",
     "search": {
       "planned": 13,
       "attempted": 13,
@@ -155,15 +155,15 @@
       "notAttempted": 0
     },
     "details": {
-      "observed": 546,
+      "observed": 549,
       "attempted": 80,
       "succeeded": 61,
       "failed": 19,
-      "notAttempted": 466
+      "notAttempted": 469
     },
     "candidates": {
-      "machine": 35,
-      "detailConfirmed": 16,
+      "machine": 34,
+      "detailConfirmed": 15,
       "detailUnconfirmed": 19
     }
   }
