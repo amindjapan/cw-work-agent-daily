@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T02:31:10.056Z",
-  "generatedAtJst": "2026/12/23 11:31",
+  "generatedAt": "2026-12-24T02:42:38.376Z",
+  "generatedAtJst": "2026/12/24 11:42",
   "keywords": [
     "Python データ整理",
     "ChatGPT リサーチ",
@@ -33,7 +33,7 @@
       "keyword": "CSV データ整理",
       "ok": true,
       "status": 200,
-      "imported": 20
+      "imported": 21
     },
     {
       "keyword": "記事 リライト",
@@ -96,8 +96,8 @@
       "imported": 50
     }
   ],
-  "totalJobs": 548,
-  "safeCandidates": 40,
+  "totalJobs": 553,
+  "safeCandidates": 42,
   "recommendation": {
     "id": "13667810",
     "title": "【ChatGPTのリサーチ経験を活かす】パン屋などの企画に携わるAI運用メンバー募集",
@@ -106,9 +106,9 @@
     "description": "日頃からChatGPTを活用して情報収集や要約を行っているものの、単発の入力作業や文字起こしだけで終わっていませんか？ せっかく身につけたAIリサーチのスキルは、より付加価値の高いSNSの企画やトレンド分析にこそ真価を発揮します。 言われた作業だけを機械的にこなしたい方よりも、AIの力を活かして裁量を広げ、継続的に報酬単価を高めていきたい方に最適な環境です。 業務に慣れて成果が見えてくれば、企画の立案から改善施策の策定までお任せする領域が広がり、貢献度に応じて報酬もしっかり見直していきます。 ◆こんな方をお待ちしています！ ・未経験でもAIツールを使ったリサーチや文章生成を試したことがある方 ・本業や副業のすきま時間を活かして、在宅で新しいスキルを磨きたい方 ・単発の低単価なタスク案件を卒業し、企画から関わる継続案件へとステップアップしたい方 ◆お任せする業務 ・ChatGPTを活用した投稿ネタのリサーチおよび競合分析 ・AIツールを用いたInstagram投稿の企画案・構成案の作成 ・運用サポート全般（マニュアルやサポート体制の中で実践的に学んでいただきます） ◆条件・報酬 ・契約形態：業務委託 ・報酬：実績と案件への貢献度に応じて個別にご相談 ◆応募フロー 1. このチャットへ「興味あります」とご返信ください。 2. 折り返し、詳細なご案内を送付いたします。 あなたのAIスキルを活かして、一段上のキャリアをここから一緒にスタートさせましょう！",
     "status": "released",
     "expiresAt": "2026-12-31",
-    "applications": 70,
-    "importedAt": "2026-12-23T02:31:12.928Z",
-    "detailCheckedAt": "2026-12-23T02:31:17.190Z",
+    "applications": 72,
+    "importedAt": "2026-12-24T02:42:43.826Z",
+    "detailCheckedAt": "2026-12-24T02:42:56.688Z",
     "url": "https://crowdworks.jp/public/jobs/13667810",
     "sourceUrl": "https://crowdworks.jp/public/jobs/search",
     "analysis": {
@@ -144,9 +144,9 @@
   "collection": {
     "schemaVersion": 1,
     "status": "attempts_completed",
-    "startedAt": "2026-12-23T02:31:10.056Z",
-    "attemptsCompletedAt": "2026-12-23T02:31:40.540Z",
-    "decisionAsOf": "2026-12-23T02:31:10.056Z",
+    "startedAt": "2026-12-24T02:42:38.376Z",
+    "attemptsCompletedAt": "2026-12-24T02:43:42.794Z",
+    "decisionAsOf": "2026-12-24T02:42:38.376Z",
     "search": {
       "planned": 13,
       "attempted": 13,
@@ -155,16 +155,16 @@
       "notAttempted": 0
     },
     "details": {
-      "observed": 548,
+      "observed": 553,
       "attempted": 80,
-      "succeeded": 59,
-      "failed": 21,
-      "notAttempted": 468
+      "succeeded": 58,
+      "failed": 22,
+      "notAttempted": 473
     },
     "candidates": {
-      "machine": 40,
-      "detailConfirmed": 19,
-      "detailUnconfirmed": 21
+      "machine": 42,
+      "detailConfirmed": 20,
+      "detailUnconfirmed": 22
     }
   }
 }
