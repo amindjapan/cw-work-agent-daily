@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T02:48:56.614Z",
-  "generatedAtJst": "2026/12/31 11:48",
+  "generatedAt": "2027-01-01T02:48:41.028Z",
+  "generatedAtJst": "2027/01/01 11:48",
   "keywords": [
     "Python データ整理",
     "ChatGPT リサーチ",
@@ -96,8 +96,8 @@
       "imported": 50
     }
   ],
-  "totalJobs": 552,
-  "safeCandidates": 46,
+  "totalJobs": 548,
+  "safeCandidates": 42,
   "recommendation": {
     "id": "13685249",
     "title": "【ChatGPT入力ができればOK】ネタ出しからアカウント全体の企画に挑戦するメンバー募集",
@@ -106,9 +106,9 @@
     "description": "ChatGPTを日常的に使っているものの、文字起こしや簡易的な要約といった単発作業にとどまっていませんか？ AIツールの本当の価値は、圧倒的なスピードを活かした「深いリサーチ」と「鋭い企画立案」にあります。 まずはAIを活用したネタ出しからスタートし、競合分析や投稿企画の提案まで踏み込むことで、替えの利かない存在へと成長できます。 機械的な指示作業をそのまま継続するよりも、分析や戦略にコミットして単価水準を引き上げたい方に最適な案件です。 ▍こんな方をお待ちしています！ ・SNS運用の専門知識はこれからでも、生成AIツールを触るのが好きな方 ・本業の業務効率化スキルを活かして、副業として実践的な運用に関わりたい方 ・誰でもできる下請けタスクを卒業し、AIを活用したディレクション領域に挑戦したい方 ▍お任せする業務 ・ChatGPT等を駆使した市場調査・トレンドを踏まえた投稿ネタの大量抽出 ・AIツールを活用した投稿文の初稿作成およびデータ分析サポート ・運用サポート全般（マニュアルやサポート体制の中で実践的に学んでいただきます） ▍条件・報酬 ・契約形態：業務委託 ・報酬：実績と案件への貢献度に応じて個別にご相談 ▍応募フロー 1. このチャットへ「興味あります」とご返信ください。 2. 折り返し、詳細なご案内を送付いたします。 AIを使いこなす力を現場の実績に変えて、次のキャリアをここから切り拓いていきましょう。",
     "status": "released",
     "expiresAt": "2027-01-10",
-    "applications": 82,
-    "importedAt": "2026-12-31T02:49:01.208Z",
-    "detailCheckedAt": "2026-12-31T02:49:15.068Z",
+    "applications": 85,
+    "importedAt": "2027-01-01T02:48:45.635Z",
+    "detailCheckedAt": "2027-01-01T02:48:55.895Z",
     "url": "https://crowdworks.jp/public/jobs/13685249",
     "sourceUrl": "https://crowdworks.jp/public/jobs/search",
     "analysis": {
@@ -147,9 +147,9 @@
   "collection": {
     "schemaVersion": 1,
     "status": "attempts_completed",
-    "startedAt": "2026-12-31T02:48:56.614Z",
-    "attemptsCompletedAt": "2026-12-31T02:49:26.136Z",
-    "decisionAsOf": "2026-12-31T02:48:56.614Z",
+    "startedAt": "2027-01-01T02:48:41.028Z",
+    "attemptsCompletedAt": "2027-01-01T02:49:07.361Z",
+    "decisionAsOf": "2027-01-01T02:48:41.028Z",
     "search": {
       "planned": 13,
       "attempted": 13,
@@ -158,16 +158,16 @@
       "notAttempted": 0
     },
     "details": {
-      "observed": 552,
+      "observed": 548,
       "attempted": 80,
-      "succeeded": 58,
-      "failed": 22,
-      "notAttempted": 472
+      "succeeded": 60,
+      "failed": 20,
+      "notAttempted": 468
     },
     "candidates": {
-      "machine": 46,
-      "detailConfirmed": 24,
-      "detailUnconfirmed": 22
+      "machine": 42,
+      "detailConfirmed": 22,
+      "detailUnconfirmed": 20
     }
   }
 }
