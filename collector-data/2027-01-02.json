@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2027-01-02T02:43:35.949Z",
+  "generatedAtJst": "2027/01/02 11:43",
+  "keywords": [
+    "Python データ整理",
+    "ChatGPT リサーチ",
+    "CSV データ整理",
+    "記事 リライト",
+    "Python スクレイピング",
+    "ChatGPT 文章 作成",
+    "データ 整理 自動化",
+    "営業リスト 作成",
+    "Excel VBA",
+    "Notion 設計",
+    "業務効率化",
+    "提案資料 作成",
+    "レポート 作成"
+  ],
+  "attempts": [
+    {
+      "keyword": "Python データ整理",
+      "ok": true,
+      "status": 200,
+      "imported": 35
+    },
+    {
+      "keyword": "ChatGPT リサーチ",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "CSV データ整理",
+      "ok": true,
+      "status": 200,
+      "imported": 21
+    },
+    {
+      "keyword": "記事 リライト",
+      "ok": true,
+      "status": 200,
+      "imported": 49
+    },
+    {
+      "keyword": "Python スクレイピング",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "ChatGPT 文章 作成",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "データ 整理 自動化",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "営業リスト 作成",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "Excel VBA",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "Notion 設計",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "業務効率化",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "提案資料 作成",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    },
+    {
+      "keyword": "レポート 作成",
+      "ok": true,
+      "status": 200,
+      "imported": 50
+    }
+  ],
+  "totalJobs": 549,
+  "safeCandidates": 42,
+  "recommendation": {
+    "id": "13685249",
+    "title": "【ChatGPT入力ができればOK】ネタ出しからアカウント全体の企画に挑戦するメンバー募集",
+    "budget": "30,000円〜50,000円",
+    "category": "",
+    "description": "ChatGPTを日常的に使っているものの、文字起こしや簡易的な要約といった単発作業にとどまっていませんか？ AIツールの本当の価値は、圧倒的なスピードを活かした「深いリサーチ」と「鋭い企画立案」にあります。 まずはAIを活用したネタ出しからスタートし、競合分析や投稿企画の提案まで踏み込むことで、替えの利かない存在へと成長できます。 機械的な指示作業をそのまま継続するよりも、分析や戦略にコミットして単価水準を引き上げたい方に最適な案件です。 ▍こんな方をお待ちしています！ ・SNS運用の専門知識はこれからでも、生成AIツールを触るのが好きな方 ・本業の業務効率化スキルを活かして、副業として実践的な運用に関わりたい方 ・誰でもできる下請けタスクを卒業し、AIを活用したディレクション領域に挑戦したい方 ▍お任せする業務 ・ChatGPT等を駆使した市場調査・トレンドを踏まえた投稿ネタの大量抽出 ・AIツールを活用した投稿文の初稿作成およびデータ分析サポート ・運用サポート全般（マニュアルやサポート体制の中で実践的に学んでいただきます） ▍条件・報酬 ・契約形態：業務委託 ・報酬：実績と案件への貢献度に応じて個別にご相談 ▍応募フロー 1. このチャットへ「興味あります」とご返信ください。 2. 折り返し、詳細なご案内を送付いたします。 AIを使いこなす力を現場の実績に変えて、次のキャリアをここから切り拓いていきましょう。",
+    "status": "released",
+    "expiresAt": "2027-01-10",
+    "applications": 88,
+    "importedAt": "2027-01-02T02:43:40.979Z",
+    "detailCheckedAt": "2027-01-02T02:43:51.655Z",
+    "url": "https://crowdworks.jp/public/jobs/13685249",
+    "sourceUrl": "https://crowdworks.jp/public/jobs/search",
+    "analysis": {
+      "score": 98,
+      "level": "high",
+      "verdict": "候補",
+      "canExecute": true,
+      "matchedSkills": [
+        "要約",
+        "文字起こし",
+        "リサーチ",
+        "調査",
+        "chatgpt",
+        "ai",
+        "業務効率化",
+        "企画",
+        "分析",
+        "提案"
+      ],
+      "strongSignals": [
+        "要約",
+        "提案",
+        "分析"
+      ],
+      "riskFlags": [],
+      "budgetYen": 50000
+    },
+    "selectionReasons": [
+      "自動化と相性のよい要素: 要約、提案、分析",
+      "募集文から確認できた報酬上限: 50,000円",
+      "危険キーワードとAI利用禁止表現は検出されませんでした",
+      "案件詳細ページの本文でも再判定済みです",
+      "機械判定の結果です。AI利用許可・採算・応募資格・安全性は別途確認が必要です"
+    ]
+  },
+  "collection": {
+    "schemaVersion": 1,
+    "status": "attempts_completed",
+    "startedAt": "2027-01-02T02:43:35.949Z",
+    "attemptsCompletedAt": "2027-01-02T02:44:03.150Z",
+    "decisionAsOf": "2027-01-02T02:43:35.949Z",
+    "search": {
+      "planned": 13,
+      "attempted": 13,
+      "succeeded": 13,
+      "failed": 0,
+      "notAttempted": 0
+    },
+    "details": {
+      "observed": 549,
+      "attempted": 80,
+      "succeeded": 60,
+      "failed": 20,
+      "notAttempted": 469
+    },
+    "candidates": {
+      "machine": 42,
+      "detailConfirmed": 22,
+      "detailUnconfirmed": 20
+    }
+  }
+}
